@@ -1,0 +1,31 @@
+{
+  "system": {
+    "debug": true,
+    "environment": "dev"
+  },
+
+  "wakeword": {
+    "porcupine_access_key": "m3sUAd0Rp7M9BpQg7xtwk1U7juAF/SBOuIphqQCn1T9NRo3Zg2FJMg==",
+    "wakeword_path": "Jarvis_en_windows_v3_0_0.ppn",
+    "cooldown_seconds": 2
+  },
+
+  "speech": {
+    "phrase_time_limit": 10,
+    "language": "en-IN",
+    "energy_threshold": 300
+  },
+
+  "tts": {
+    "rate": 165,
+    "volume": 1.0,
+    "voice": "english"
+  },
+
+  "database": {
+    "driver": "SQL Server",
+    "server": "DESKTOP-VNDJ85A\\REPSERVER",
+    "database": "subdb",
+    "trusted_connection": true
+  }
+}
